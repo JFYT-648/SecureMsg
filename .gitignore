@@ -1,35 +1,26 @@
-# Gradle files
-.gradle/
-build/
-.kotlin/
+# 本地构建工具链与依赖缓存（不随源码发布）
+/toolchain/
 
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
-*.apk
-output-metadata.json
-
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
+# 发布签名密钥与口令（绝不入库，请单独备份）
+/signing/
 *.jks
 *.keystore
+keystore.properties
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# 构建产物
+bin/
+obj/
+build/
+.gradle/
+out/
+local.properties
 
-# Android Profiling
-*.hprof
+# IDE
+.idea/
+*.iml
+.vs/
+*.user
+
+# 测试与日志
+test-results/
+*.log
